@@ -33,13 +33,13 @@ function Home(){
                         <Box position="absolute" zIndex={5}  left={0} right={0} p={4}>
                             <Stack maxW={'2xl'} align={'flex-start'} spacing={6} alignSelf={'flex-start'} textAlign={"left"} mt={200}>
                                 <Text
-                                    color={'white'}       
+                                    color={'BLACK'}       
                                     fontWeight={"semibold"}
                                     lineHeight={1.2}
                                     fontSize={useBreakpointValue({ base: '1xl', md: '1xl' })}>
-                                    WE GIVE YOU THE BEST
+                                    WE GIVE YOU THE BEST 
                                 </Text>
-                                <Text color={'#13d6a8'}
+                                <Text color={'#111312ff'}
                                     fontWeight={700}
                                     lineHeight={1.2}
                                     fontSize={useBreakpointValue({ base: '3xl', md: '5xl' })}>
